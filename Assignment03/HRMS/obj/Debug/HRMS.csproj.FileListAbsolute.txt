@@ -1,0 +1,10 @@
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\HRMS\bin\Debug\HRMS.exe.config
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\HRMS\bin\Debug\HRMS.exe
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\HRMS\bin\Debug\HRMS.pdb
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\HRMS\bin\Debug\EmployeeLib.dll
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\HRMS\bin\Debug\EmployeeLib.pdb
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\HRMS\obj\Debug\HRMS.csproj.AssemblyReference.cache
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\HRMS\obj\Debug\HRMS.csproj.CoreCompileInputs.cache
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\HRMS\obj\Debug\HRMS.csproj.Up2Date
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\HRMS\obj\Debug\HRMS.exe
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\HRMS\obj\Debug\HRMS.pdb

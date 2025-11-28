@@ -1,0 +1,6 @@
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\MathsLib\bin\Debug\MathsLib.dll
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\MathsLib\bin\Debug\MathsLib.pdb
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\MathsLib\obj\Debug\MathsLib.csproj.AssemblyReference.cache
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\MathsLib\obj\Debug\MathsLib.csproj.CoreCompileInputs.cache
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\MathsLib\obj\Debug\MathsLib.dll
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\MathsLib\obj\Debug\MathsLib.pdb

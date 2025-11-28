@@ -1,0 +1,6 @@
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\EmployeeLib\bin\Debug\EmployeeLib.dll
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\EmployeeLib\bin\Debug\EmployeeLib.pdb
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\EmployeeLib\obj\Debug\EmployeeLib.csproj.AssemblyReference.cache
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\EmployeeLib\obj\Debug\EmployeeLib.csproj.CoreCompileInputs.cache
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\EmployeeLib\obj\Debug\EmployeeLib.dll
+E:\K-DAC\my-git\MS.NET\Assignment03\Assignment03\EmployeeLib\obj\Debug\EmployeeLib.pdb

@@ -1,0 +1,8 @@
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\Calculator\bin\Debug\Calculator.exe.config
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\Calculator\bin\Debug\Calculator.exe
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\Calculator\bin\Debug\Calculator.pdb
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\Calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\Calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\Calculator\obj\Debug\Calculator.exe
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\Calculator\obj\Debug\Calculator.pdb
+E:\K-DAC\my-git\MS.NET\Assignment04\Assignment04\Calculator\obj\Debug\Calculator.exe.config
